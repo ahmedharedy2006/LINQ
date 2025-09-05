@@ -1,0 +1,14 @@
+D:\Smart Vision\LINQ\LinqLab02\bin\Debug\net8.0\LinqLab02.exe
+D:\Smart Vision\LINQ\LinqLab02\bin\Debug\net8.0\LinqLab02.deps.json
+D:\Smart Vision\LINQ\LinqLab02\bin\Debug\net8.0\LinqLab02.runtimeconfig.json
+D:\Smart Vision\LINQ\LinqLab02\bin\Debug\net8.0\LinqLab02.dll
+D:\Smart Vision\LINQ\LinqLab02\bin\Debug\net8.0\LinqLab02.pdb
+D:\Smart Vision\LINQ\LinqLab02\obj\Debug\net8.0\LinqLab02.GeneratedMSBuildEditorConfig.editorconfig
+D:\Smart Vision\LINQ\LinqLab02\obj\Debug\net8.0\LinqLab02.AssemblyInfoInputs.cache
+D:\Smart Vision\LINQ\LinqLab02\obj\Debug\net8.0\LinqLab02.AssemblyInfo.cs
+D:\Smart Vision\LINQ\LinqLab02\obj\Debug\net8.0\LinqLab02.csproj.CoreCompileInputs.cache
+D:\Smart Vision\LINQ\LinqLab02\obj\Debug\net8.0\LinqLab02.dll
+D:\Smart Vision\LINQ\LinqLab02\obj\Debug\net8.0\refint\LinqLab02.dll
+D:\Smart Vision\LINQ\LinqLab02\obj\Debug\net8.0\LinqLab02.pdb
+D:\Smart Vision\LINQ\LinqLab02\obj\Debug\net8.0\LinqLab02.genruntimeconfig.cache
+D:\Smart Vision\LINQ\LinqLab02\obj\Debug\net8.0\ref\LinqLab02.dll
